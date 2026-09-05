@@ -131,8 +131,6 @@ public class KshamaThakur {
 
 ## 🐍 Contribution Snake Animation
 
-> Create this using GitHub Actions (instructions below)
-
 <div align="center">
 
 ![Snake animation](https://github.com/Kshama77/Kshama77/blob/output/github-contribution-grid-snake-dark.svg)
