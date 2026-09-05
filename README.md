@@ -77,6 +77,24 @@ public class KshamaThakur {
 
 ---
 
+---
+
+## 🏆 Certifications
+
+<div align="center">
+
+### ☁️ AWS Certified Cloud Practitioner
+
+<img src="images/aws-cloud-practitioner.png" width="180"/>
+
+**Issued by Amazon Web Services (AWS)**
+
+🔗 [Verify my AWS Certification](https://www.credly.com/badges/7db04686-3d3b-4a5f-8224-62581a1f40e7/)
+
+</div>
+
+---
+
 ## 📊 GitHub Analytics
 
 <div align="center">
